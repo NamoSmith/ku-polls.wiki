@@ -11,5 +11,5 @@ A poll web app that allows users to choose specific question and then can vote i
 ##  Acceptance Criteria
 1. All features work perfectly as described above.
 2. All links must direct users to the correct page.
-3. Users can vote and see the correct result.
+3. Users can vote and then see the correct result.
 4. The web application must pass all unit tests.
