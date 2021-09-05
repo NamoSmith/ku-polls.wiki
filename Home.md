@@ -1,3 +1,4 @@
 #  Ku Polls Wiki
 * [Vision Statement](https://github.com/NamoSmith/ku-polls/wiki/Vision-Statement)    
 * [Requirements](https://github.com/NamoSmith/ku-polls/wiki/Requirements)
+* [Iteration1 Plan](https://github.com/NamoSmith/ku-polls/wiki/Iteration1-Plan)
