@@ -1,5 +1,5 @@
 ##  Goal
-A poll web app that allows users to choose specific question and then can vote it as they like. After that, the app will correctly calculate the votes on each choices and finally shows the result to the user.
+A polls web app that allows users to choose specific question and then can vote it as they like. After that, the app will correctly calculate votes on each choices and finally shows the results to the users.
 
 ##  Features
 1. Display a list of opened polls questions to users.
