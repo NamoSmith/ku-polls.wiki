@@ -10,5 +10,6 @@
 
 ## Acceptance Criteria
 - All Visitors can see a list of polls.
+- Only authenticated users can vote.
 - All test cases pass.
 - All links navigate users to the correct pages.
