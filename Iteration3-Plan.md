@@ -1,5 +1,6 @@
 ## Goal
 - Add user authentication.
+- Allow only authenticated users to be able to vote.
 - Allow each users to have only 1 vote per poll.
 
 ## Features
